@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { handleStaffRegister, readJsonBody } from '../server/authHandlers';
+import { handleStaffRegister, readJsonBody } from '../server/authHandlers.js';
 
 export default async function handler(
   req: IncomingMessage & { body?: unknown },
