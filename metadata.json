@@ -1,0 +1,8 @@
+{
+  "name": "Dispensasi Santri PP Nurus Salam",
+  "description": "Sistem manajemen dispensasi santri Pondok Pesantren Nurus Salam dengan Firebase Realtime Database (CDN SDK), otentikasi role admin & pendamping, serta auto-seed 300+ master data santri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
